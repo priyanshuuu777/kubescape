@@ -1,0 +1,51 @@
+Generated posture HTML (navigation and section headings)
+--- before/posture.html
++++ after/posture.html
+@@ -1,4 +1,10 @@
+-<h2>Summary:</h2>
+-<h2>Details</h2>
+-<h2>Scan Coverage</h2>
+-<h2>Failed Resources:</h2>
++<nav aria-label="Report contents">
++<li><a href="#summary">Summary</a></li>
++<li><a href="#details">Details</a></li>
++<li><a href="#scan-coverage">Scan Coverage</a></li>
++<li><a href="#failed-resources">Failed Resources</a></li>
++</nav>
++<h2 id="summary" tabindex="-1">Summary:</h2>
++<h2 id="details" tabindex="-1">Details</h2>
++<h2 id="scan-coverage" tabindex="-1">Scan Coverage</h2>
++<h2 id="failed-resources" tabindex="-1">Failed Resources:</h2>
+before/posture: links=(none); keyboard jumps=0; print nav=(absent); external requests=0
+before/image: links=(none); keyboard jumps=0; print nav=(absent); external requests=0
+before/posture-full-coverage: links=(none); keyboard jumps=0; print nav=(absent); external requests=0
+before/combined: links=(none); keyboard jumps=0; print nav=(absent); external requests=0
+after/posture: links=summary, details, scan-coverage, failed-resources; keyboard jumps=4; print nav=none; external requests=0
+after/image: links=images-scanned, vulnerabilities; keyboard jumps=2; print nav=none; external requests=0
+after/posture-full-coverage: links=summary, details, failed-resources; keyboard jumps=3; print nav=none; external requests=0
+after/combined: links=summary, details, scan-coverage, failed-resources, images-scanned, vulnerabilities; keyboard jumps=6; print nav=none; external requests=0
+
+before/posture-a4.txt (pdftotext -layout)
+C-9099                                     C-9099                                missing:
+                                                                                 example.invalid/v1/syntheticdiagnosticabcdefghijab
+
+before/posture-letter.txt (pdftotext -layout)
+C-9099                                     C-9099                                missing:
+                                                                                 example.invalid/v1/syntheticdiagnosticabcdefghijabcd
+
+after/posture-a4.txt (pdftotext -layout)
+C-9099                          C-9099                             missing:
+                                                                   example.invalid/v1/syntheticdiagnosti
+                                                                   cabcdefghijabcdefghijabcdefghijabc
+                                                                   defghijabcdefghijabcdefghijabcdefgh
+                                                                   ijabcdefghijabcdefghijabcdefghijabcd
+                                                                   efghijabcdefghijabcdefghijcoveragee
+                                                                   nd
+
+after/posture-letter.txt (pdftotext -layout)
+C-9099                          C-9099   missing:
+                                         example.invalid/v1/syntheticdiagnostic
+                                         abcdefghijabcdefghijabcdefghijabcdef
+                                         ghijabcdefghijabcdefghijabcdefghijab
+                                         cdefghijabcdefghijabcdefghijabcdefgh
+                                         ijabcdefghijabcdefghijcoverageend

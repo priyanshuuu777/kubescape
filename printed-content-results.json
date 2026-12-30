@@ -1,0 +1,110 @@
+{
+  "before": {
+    "posture-a4": {
+      "pages": 5,
+      "full_coverage_diagnostic": false,
+      "coverage_page": 2,
+      "assisted_remediation_header_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "tall_cell_pages": [
+        3,
+        4
+      ]
+    },
+    "image-a4": {
+      "pages": 5,
+      "vulnerability_header_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "posture-letter": {
+      "pages": 6,
+      "full_coverage_diagnostic": false,
+      "coverage_page": 2,
+      "assisted_remediation_header_pages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "tall_cell_pages": [
+        3,
+        4,
+        5
+      ]
+    },
+    "image-letter": {
+      "pages": 5,
+      "vulnerability_header_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "after": {
+    "posture-a4": {
+      "pages": 7,
+      "full_coverage_diagnostic": true,
+      "coverage_page": 2,
+      "assisted_remediation_header_pages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tall_cell_pages": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "image-a4": {
+      "pages": 3,
+      "vulnerability_header_pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    "posture-letter": {
+      "pages": 7,
+      "full_coverage_diagnostic": true,
+      "coverage_page": 2,
+      "assisted_remediation_header_pages": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "tall_cell_pages": [
+        4,
+        5,
+        6
+      ]
+    },
+    "image-letter": {
+      "pages": 3,
+      "vulnerability_header_pages": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

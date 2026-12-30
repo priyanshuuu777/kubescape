@@ -1,0 +1,186 @@
+{
+  "browser": "Chrome/144.0.7559.97",
+  "screen": "1280 x 850, scale 1",
+  "reports": {
+    "before": {
+      "posture": {
+        "links": [],
+        "headings": [
+          "Summary:",
+          "Details",
+          "Scan Coverage",
+          "Failed Resources:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": null,
+        "reportContentMatches": null,
+        "printNavigation": null,
+        "externalRequests": []
+      },
+      "image": {
+        "links": [],
+        "headings": [
+          "Images scanned:",
+          "Vulnerabilities:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": null,
+        "reportContentMatches": null,
+        "printNavigation": null,
+        "externalRequests": []
+      },
+      "posture-full-coverage": {
+        "links": [],
+        "headings": [
+          "Summary:",
+          "Details",
+          "Failed Resources:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": null,
+        "reportContentMatches": null,
+        "printNavigation": null,
+        "externalRequests": []
+      },
+      "combined": {
+        "links": [],
+        "headings": [
+          "Summary:",
+          "Details",
+          "Scan Coverage",
+          "Failed Resources:",
+          "Images scanned:",
+          "Vulnerabilities:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": null,
+        "reportContentMatches": null,
+        "printNavigation": null,
+        "externalRequests": []
+      }
+    },
+    "after": {
+      "posture": {
+        "links": [
+          "summary",
+          "details",
+          "scan-coverage",
+          "failed-resources"
+        ],
+        "headings": [
+          "Summary:",
+          "Details",
+          "Scan Coverage",
+          "Failed Resources:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": "block",
+        "reportContentMatches": true,
+        "keyboardLinks": [
+          "summary",
+          "details",
+          "scan-coverage",
+          "failed-resources"
+        ],
+        "printNavigation": "none",
+        "externalRequests": []
+      },
+      "image": {
+        "links": [
+          "images-scanned",
+          "vulnerabilities"
+        ],
+        "headings": [
+          "Images scanned:",
+          "Vulnerabilities:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": "block",
+        "reportContentMatches": true,
+        "keyboardLinks": [
+          "images-scanned",
+          "vulnerabilities"
+        ],
+        "printNavigation": "none",
+        "externalRequests": []
+      },
+      "posture-full-coverage": {
+        "links": [
+          "summary",
+          "details",
+          "failed-resources"
+        ],
+        "headings": [
+          "Summary:",
+          "Details",
+          "Failed Resources:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": "block",
+        "reportContentMatches": true,
+        "keyboardLinks": [
+          "summary",
+          "details",
+          "failed-resources"
+        ],
+        "printNavigation": "none",
+        "externalRequests": []
+      },
+      "combined": {
+        "links": [
+          "summary",
+          "details",
+          "scan-coverage",
+          "failed-resources",
+          "images-scanned",
+          "vulnerabilities"
+        ],
+        "headings": [
+          "Summary:",
+          "Details",
+          "Scan Coverage",
+          "Failed Resources:",
+          "Images scanned:",
+          "Vulnerabilities:"
+        ],
+        "targetsExist": true,
+        "uniqueIDs": true,
+        "logoLoaded": true,
+        "bodyWidth": 960,
+        "screenNavigation": "block",
+        "reportContentMatches": true,
+        "keyboardLinks": [
+          "summary",
+          "details",
+          "scan-coverage",
+          "failed-resources",
+          "images-scanned",
+          "vulnerabilities"
+        ],
+        "printNavigation": "none",
+        "externalRequests": []
+      }
+    }
+  }
+}

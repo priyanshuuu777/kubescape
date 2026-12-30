@@ -1,0 +1,9 @@
+before d58b12fe46e90c6e12a7538d0144409a62d9ac16
+=== RUN   TestWriteHTMLReportEvidence
+[success] Scan results saved. filename: <evidence-dir>/before/posture.html
+[success] Scan results saved. filename: <evidence-dir>/before/image.html
+[success] Scan results saved. filename: <evidence-dir>/before/posture-full-coverage.html
+[success] Scan results saved. filename: <evidence-dir>/before/combined.html
+--- PASS: TestWriteHTMLReportEvidence (0.02s)
+PASS
+ok  	github.com/kubescape/kubescape/v4/core/pkg/resultshandling/printer/v2	1.783s

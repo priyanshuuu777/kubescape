@@ -1,0 +1,329 @@
+Kubescape Scan Report
+Summary:
+
+All                                     Failed   Skipped
+50                                      50       0
+
+Details
+Severity   Control Name                          Failed      All       Risk Score,
+                                                 Resources Resources %
+High       Synthetic posture check 01                      1         1           40
+High       Synthetic posture check 02                      1         1           40
+High       Synthetic posture check 03                      1         1           40
+High       Synthetic posture check 04                      1         1           40
+High       Synthetic posture check 05                      1         1           40
+High       Synthetic posture check 06                      1         1           40
+High       Synthetic posture check 07                      1         1           40
+High       Synthetic posture check 08                      1         1           40
+High       Synthetic posture check 09                      1         1           40
+High       Synthetic posture check 10                      1         1           40
+High       Synthetic posture check 11                      1         1           40
+High       Synthetic posture check 12                      1         1           40
+High       Synthetic posture check 13                      1         1           40
+High       Synthetic posture check 14                      1         1           40
+High       Synthetic posture check 15                      1         1           40
+High       Synthetic posture check 16                      1         1           40
+High       Synthetic posture check 17                      1         1           40
+High       Synthetic posture check 18                      1         1           40
+High       Synthetic posture check 19                      1         1           40
+High       Synthetic posture check 20                      1         1           40
+High       Synthetic posture check 21                      1         1           40
+High       Synthetic posture check 22                      1         1           40
+High       Synthetic posture check 23                      1         1           40
+High       Synthetic posture check 24                      1         1           40
+High       Synthetic posture check 25                      1         1           40
+High       Synthetic posture check 26                      1         1           40
+High       Synthetic posture check 27                      1         1           40
+High       Synthetic posture check 28                      1         1           40
+High       Synthetic posture check 29                      1         1           40
+High       Synthetic posture check 30                      1         1           40
+High       Synthetic posture check 31                      1         1           40
+High       Synthetic posture check 32                      1         1           40
+High       Synthetic posture check 33                      1         1           40
+High       Synthetic posture check 34                      1         1           40
+High       Synthetic posture check 35                      1         1           40
+High       Synthetic posture check 36                      1         1           40
+High       Synthetic posture check 37                      1         1           40
+High       Synthetic posture check 38                      1         1           40
+High       Synthetic posture check 39                      1         1           40
+Severity      Control Name                                                      Failed      All       Risk Score,
+                                                                                Resources Resources %
+High          Synthetic posture check 40                                                  1         1           40
+High          Synthetic posture check 41                                                  1         1           40
+High          Synthetic posture check 42                                                  1         1           40
+High          Synthetic posture check 43                                                  1         1           40
+High          Synthetic posture check 44                                                  1         1           40
+High          Synthetic posture check 45                                                  1         1           40
+High          Synthetic posture check 46                                                  1         1           40
+High          Synthetic posture check 47                                                  1         1           40
+High          Synthetic posture check 48                                                  1         1           40
+High          Synthetic posture check 49                                                  1         1           40
+High          Synthetic posture check 50                                                  1         1           40
+
+Scan Coverage
+Coverage Score: 98% ⚠️ Degraded
+Evaluated 50 of 51 controls
+Control ID                                 Name                                  Reason
+C-9099                                     C-9099                                missing:
+                                                                                 example.invalid/v1/syntheticdiagnosticabcdefghijabcd
+
+Failed Resources:
+Name: synthetic-web
+ApiVersion:
+Kind: Deployment
+Name: synthetic-web
+Namespace: demo
+Severity Name                                       Docs     Assisted Remediation
+High         Synthetic posture check 01             C-9001   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng01
+High         Synthetic posture check 02             C-9002   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng02
+High         Synthetic posture check 03             C-9003   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng03
+High         Synthetic posture check 04             C-9004   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng04
+High         Synthetic posture check 05             C-9005   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng05
+High         Synthetic posture check 06             C-9006   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng06
+High         Synthetic posture check 07             C-9007   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng07
+High         Synthetic posture check 08             C-9008   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng08
+High         Synthetic posture check 09             C-9009   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng09
+High         Synthetic posture check 10             C-9010   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng10
+High         Synthetic posture check 11             C-9011   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng11
+High         Synthetic posture check 12             C-9012   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                             ng12
+Severity   Name                         Docs     Assisted Remediation
+High       Synthetic posture check 13   C-9013   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng13
+High       Synthetic posture check 14   C-9014   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng14
+High       Synthetic posture check 15   C-9015   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng15
+High       Synthetic posture check 16   C-9016   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng16
+High       Synthetic posture check 17   C-9017   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng17
+High       Synthetic posture check 18   C-9018   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng18
+High       Synthetic posture check 19   C-9019   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng19
+High       Synthetic posture check 20   C-9020   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng20
+High       Synthetic posture check 21   C-9021   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng21
+High       Synthetic posture check 22   C-9022   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng22
+High       Synthetic posture check 23   C-9023   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng23
+High       Synthetic posture check 24   C-9024   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng24
+High       Synthetic posture check 25   C-9025   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence001
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence002
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence003
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence004
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence005
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence006
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence007
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence008
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence009
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence010
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence011
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence012
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence013
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence014
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence015
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence016
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence017
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence018
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence019
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence020
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence021
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence022
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence023
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence024
+Severity   Name   Docs   Assisted Remediation
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence025
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence026
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence027
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence028
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence029
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence030
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence031
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence032
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence033
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence034
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence035
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence036
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence037
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence038
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence039
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence040
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence041
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence042
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence043
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence044
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence045
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence046
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence047
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence048
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence049
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence050
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence051
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence052
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence053
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence054
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence055
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence056
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence057
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence058
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence059
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence060
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence061
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence062
+                         spec.template.spec.containers[0].securityContext.syntheticSetti
+                         ng25.syntheticEvidence063
+Severity   Name                         Docs     Assisted Remediation
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence064
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence065
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence066
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence067
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence068
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence069
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence070
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence071
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence072
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence073
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence074
+                                                 spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng25.syntheticEvidence075
+High       Synthetic posture check 26   C-9026   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng26
+High       Synthetic posture check 27   C-9027   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng27
+High       Synthetic posture check 28   C-9028   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng28
+High       Synthetic posture check 29   C-9029   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng29
+High       Synthetic posture check 30   C-9030   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng30
+High       Synthetic posture check 31   C-9031   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng31
+High       Synthetic posture check 32   C-9032   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng32
+High       Synthetic posture check 33   C-9033   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng33
+High       Synthetic posture check 34   C-9034   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng34
+High       Synthetic posture check 35   C-9035   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng35
+High       Synthetic posture check 36   C-9036   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng36
+High       Synthetic posture check 37   C-9037   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng37
+High       Synthetic posture check 38   C-9038   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng38
+High       Synthetic posture check 39   C-9039   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng39
+High       Synthetic posture check 40   C-9040   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng40
+High       Synthetic posture check 41   C-9041   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng41
+High       Synthetic posture check 42   C-9042   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng42
+High       Synthetic posture check 43   C-9043   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng43
+High       Synthetic posture check 44   C-9044   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng44
+High       Synthetic posture check 45   C-9045   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng45
+High       Synthetic posture check 46   C-9046   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng46
+High       Synthetic posture check 47   C-9047   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng47
+Severity   Name                         Docs     Assisted Remediation
+High       Synthetic posture check 48   C-9048   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng48
+High       Synthetic posture check 49   C-9049   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng49
+High       Synthetic posture check 50   C-9050   spec.template.spec.containers[0].securityContext.syntheticSetti
+                                                 ng50
+

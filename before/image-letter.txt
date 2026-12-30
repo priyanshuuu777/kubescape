@@ -1,0 +1,196 @@
+Kubescape Scan Report
+Images scanned:
+registry.example.invalid/demo/web:1.2.3
+
+Vulnerabilities:
+Severity CVE       KEV        EPSS Package             Version   Fixed In
+High CVE-2099-0001 yes 63.9% (99th) synthetic-library- 1.2.3     1.2.4
+                                    01
+High CVE-2099-0002              N/A synthetic-library- 1.2.3     1.2.4
+                                    02
+High CVE-2099-0003              N/A synthetic-library- 1.2.3     1.2.4
+                                    03
+High CVE-2099-0004              N/A synthetic-library- 1.2.3     1.2.4
+                                    04
+High CVE-2099-0005              N/A synthetic-library- 1.2.3     1.2.4
+                                    05
+High CVE-2099-0006              N/A synthetic-library- 1.2.3     1.2.4
+                                    06
+High CVE-2099-0007              N/A synthetic-library- 1.2.3     1.2.4
+                                    07
+High CVE-2099-0008              N/A synthetic-library- 1.2.3     1.2.4
+                                    08
+High CVE-2099-0009              N/A synthetic-library- 1.2.3     1.2.4
+                                    09
+High CVE-2099-0010              N/A synthetic-library- 1.2.3     1.2.4
+                                    10
+High CVE-2099-0011              N/A synthetic-library- 1.2.3     1.2.4
+                                    11
+High CVE-2099-0012              N/A synthetic-library- 1.2.3     1.2.4
+                                    12
+High CVE-2099-0013              N/A synthetic-library- 1.2.3     1.2.4
+                                    13
+High CVE-2099-0014              N/A synthetic-library- 1.2.3     1.2.4
+                                    14
+Severity CVE       KEV   EPSS Package             Version   Fixed In
+High CVE-2099-0015         N/A synthetic-library- 1.2.3     1.2.4
+                               15
+High CVE-2099-0016         N/A synthetic-library- 1.2.3     1.2.4
+                               16
+High CVE-2099-0017         N/A synthetic-library- 1.2.3     1.2.4
+                               17
+High CVE-2099-0018         N/A synthetic-library- 1.2.3     1.2.4
+                               18
+High CVE-2099-0019         N/A synthetic-library- 1.2.3     1.2.4
+                               19
+High CVE-2099-0020         N/A synthetic-         1.2.3     1.2.4
+                               package-
+                               abcdefghijabcdefg
+                               hijabcdefghijabcd
+                               efghijabcdefghijab
+                               cdefghijabcdefghij
+                               abcdefghijabcdefg
+                               hijabcdefghijabcd
+                               efghijabcdefghijab
+                               cdefghijabcdefghij
+                               -packageend
+High   CVE-2099-0021       N/A synthetic-library- 1.2.3     1.2.4
+                               21
+High   CVE-2099-0022       N/A synthetic-library- 1.2.3     1.2.4
+                               22
+High   CVE-2099-0023       N/A synthetic-library- 1.2.3     1.2.4
+                               23
+High   CVE-2099-0024       N/A synthetic-library- 1.2.3     1.2.4
+                               24
+High   CVE-2099-0025       N/A synthetic-library- 1.2.3     1.2.4
+                               25
+High   CVE-2099-0026       N/A synthetic-library- 1.2.3     1.2.4
+                               26
+High   CVE-2099-0027       N/A synthetic-library- 1.2.3     1.2.4
+                               27
+High   CVE-2099-0028       N/A synthetic-library- 1.2.3     1.2.4
+                               28
+High   CVE-2099-0029       N/A synthetic-library- 1.2.3     1.2.4
+                               29
+High   CVE-2099-0030       N/A synthetic-library- 1.2.3     1.2.4
+                               30
+High   CVE-2099-0031       N/A synthetic-library- 1.2.3     1.2.4
+                               31
+Severity CVE       KEV   EPSS Package             Version   Fixed In
+High CVE-2099-0032         N/A synthetic-library- 1.2.3     1.2.4
+                               32
+High CVE-2099-0033         N/A synthetic-library- 1.2.3     1.2.4
+                               33
+High CVE-2099-0034         N/A synthetic-library- 1.2.3     1.2.4
+                               34
+High CVE-2099-0035         N/A synthetic-library- 1.2.3     1.2.4
+                               35
+High CVE-2099-0036         N/A synthetic-library- 1.2.3     1.2.4
+                               36
+High CVE-2099-0037         N/A synthetic-library- 1.2.3     1.2.4
+                               37
+High CVE-2099-0038         N/A synthetic-library- 1.2.3     1.2.4
+                               38
+High CVE-2099-0039         N/A synthetic-library- 1.2.3     1.2.4
+                               39
+High CVE-2099-0040         N/A synthetic-library- 1.2.3     1.2.4
+                               40
+High CVE-2099-0041         N/A synthetic-library- 1.2.3     1.2.4
+                               41
+High CVE-2099-0042         N/A synthetic-library- 1.2.3     1.2.4
+                               42
+High CVE-2099-0043         N/A synthetic-library- 1.2.3     1.2.4
+                               43
+High CVE-2099-0044         N/A synthetic-library- 1.2.3     1.2.4
+                               44
+High CVE-2099-0045         N/A synthetic-library- 1.2.3     1.2.4
+                               45
+High CVE-2099-0046         N/A synthetic-library- 1.2.3     1.2.4
+                               46
+High CVE-2099-0047         N/A synthetic-library- 1.2.3     1.2.4
+                               47
+High CVE-2099-0048         N/A synthetic-library- 1.2.3     1.2.4
+                               48
+High CVE-2099-0049         N/A synthetic-library- 1.2.3     1.2.4
+                               49
+High CVE-2099-0050         N/A synthetic-library- 1.2.3     1.2.4
+                               50
+High CVE-2099-0051         N/A synthetic-library- 1.2.3     1.2.4
+                               51
+High CVE-2099-0052         N/A synthetic-library- 1.2.3     1.2.4
+                               52
+Severity CVE       KEV   EPSS Package             Version   Fixed In
+High CVE-2099-0053         N/A synthetic-library- 1.2.3     1.2.4
+                               53
+High CVE-2099-0054         N/A synthetic-library- 1.2.3     1.2.4
+                               54
+High CVE-2099-0055         N/A synthetic-library- 1.2.3     1.2.4
+                               55
+High CVE-2099-0056         N/A synthetic-library- 1.2.3     1.2.4
+                               56
+High CVE-2099-0057         N/A synthetic-library- 1.2.3     1.2.4
+                               57
+High CVE-2099-0058         N/A synthetic-library- 1.2.3     1.2.4
+                               58
+High CVE-2099-0059         N/A synthetic-library- 1.2.3     1.2.4
+                               59
+High CVE-2099-0060         N/A synthetic-library- 1.2.3     1.2.4
+                               60
+High CVE-2099-0061         N/A synthetic-library- 1.2.3     1.2.4
+                               61
+High CVE-2099-0062         N/A synthetic-library- 1.2.3     1.2.4
+                               62
+High CVE-2099-0063         N/A synthetic-library- 1.2.3     1.2.4
+                               63
+High CVE-2099-0064         N/A synthetic-library- 1.2.3     1.2.4
+                               64
+High CVE-2099-0065         N/A synthetic-library- 1.2.3     1.2.4
+                               65
+High CVE-2099-0066         N/A synthetic-library- 1.2.3     1.2.4
+                               66
+High CVE-2099-0067         N/A synthetic-library- 1.2.3     1.2.4
+                               67
+High CVE-2099-0068         N/A synthetic-library- 1.2.3     1.2.4
+                               68
+High CVE-2099-0069         N/A synthetic-library- 1.2.3     1.2.4
+                               69
+High CVE-2099-0070         N/A synthetic-library- 1.2.3     1.2.4
+                               70
+High CVE-2099-0071         N/A synthetic-library- 1.2.3     1.2.4
+                               71
+High CVE-2099-0072         N/A synthetic-library- 1.2.3     1.2.4
+                               72
+High CVE-2099-0073         N/A synthetic-library- 1.2.3     1.2.4
+                               73
+Severity CVE       KEV   EPSS Package             Version   Fixed In
+High CVE-2099-0074         N/A synthetic-library- 1.2.3     1.2.4
+                               74
+High CVE-2099-0075         N/A synthetic-library- 1.2.3     1.2.4
+                               75
+High CVE-2099-0076         N/A synthetic-library- 1.2.3     1.2.4
+                               76
+High CVE-2099-0077         N/A synthetic-library- 1.2.3     1.2.4
+                               77
+High CVE-2099-0078         N/A synthetic-library- 1.2.3     1.2.4
+                               78
+High CVE-2099-0079         N/A synthetic-library- 1.2.3     1.2.4
+                               79
+High CVE-2099-0080         N/A synthetic-library- 1.2.3     1.2.4
+                               80
+High CVE-2099-0081         N/A synthetic-library- 1.2.3     1.2.4
+                               81
+High CVE-2099-0082         N/A synthetic-library- 1.2.3     1.2.4
+                               82
+High CVE-2099-0083         N/A synthetic-library- 1.2.3     1.2.4
+                               83
+High CVE-2099-0084         N/A synthetic-library- 1.2.3     1.2.4
+                               84
+High CVE-2099-0085         N/A synthetic-library- 1.2.3     1.2.4
+                               85
+High CVE-2099-0086         N/A synthetic-library- 1.2.3     1.2.4
+                               86
+High CVE-2099-0087         N/A synthetic-library- 1.2.3     1.2.4
+                               87
+High CVE-2099-0088         N/A synthetic-library- 1.2.3     1.2.4
+                               88
+
