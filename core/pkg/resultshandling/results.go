@@ -656,9 +656,9 @@ func NewPrinter(ctx context.Context, printFormat string, scanInfo *cautils.ScanI
 	case printer.GitHubActionsFormat:
 		return printerv2.NewGitHubActionsPrinter()
 	case printer.CycloneDXFormat:
-		return printerv2.NewCycloneDXPrinter()
+		return &printerv2.CycloneDXPrinter{PerImage: scanInfo != nil && scanInfo.SBOMPerImage}
 	case printer.SPDXFormat:
-		return printerv2.NewSPDXPrinter()
+		return &printerv2.SPDXPrinter{PerImage: scanInfo != nil && scanInfo.SBOMPerImage}
 	case printer.PolicyReportFormat:
 		pp := printerv2.NewPolicyReportPrinter()
 		if scanInfo != nil {

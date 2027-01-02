@@ -288,6 +288,9 @@ func ValidateOutputPrinters(scanInfo *cautils.ScanInfo) error {
 // and validates safety against input sources, optionally skipping recursive directory traversal.
 func validateAndResolvePrinters(scanInfo *cautils.ScanInfo, traverseDirs bool) ([]string, error) {
 	requested := scanInfo.Formats()
+	if scanInfo.SBOMPerImage {
+		return validatePerImageSBOMOutput(scanInfo, requested)
+	}
 	formats := make([]string, 0, len(requested))
 	containPrettyPrinter := false
 	resolvedPaths := make(map[string]string)
@@ -332,6 +335,36 @@ func validateAndResolvePrinters(scanInfo *cautils.ScanInfo, traverseDirs bool) (
 		}
 	}
 
+	return formats, nil
+}
+
+func validatePerImageSBOMOutput(scanInfo *cautils.ScanInfo, formats []string) ([]string, error) {
+	if len(formats) != 1 || (formats[0] != printer.CycloneDXFormat && formats[0] != printer.SPDXFormat) {
+		return nil, fmt.Errorf("--sbom-per-image requires exactly one format: cyclonedx-json or spdx-json")
+	}
+	if len(scanInfo.KubeContexts) != 0 || scanInfo.View == string(cautils.AttackScenarioViewType) {
+		return nil, fmt.Errorf("--sbom-per-image is not supported with fleet scans or the attack scenario view")
+	}
+	if scanInfo.Hide || scanInfo.EncryptionEnabled {
+		return nil, fmt.Errorf("--sbom-per-image is not supported with --hide or --encrypt")
+	}
+	if _, err := resultshandling.ValidatePrinter(scanInfo.ScanType, scanInfo.GetScanningContext(), formats[0], scanInfo.ScanImages); err != nil {
+		return nil, err
+	}
+	if err := validateSBOMOutput(scanInfo, formats[0]); err != nil {
+		return nil, err
+	}
+	dir := strings.TrimSpace(scanInfo.Output)
+	if dir == "" {
+		return nil, fmt.Errorf("--sbom-per-image requires an existing --output directory")
+	}
+	info, err := os.Stat(dir)
+	if err != nil {
+		return nil, fmt.Errorf("--sbom-per-image requires an existing --output directory: %w", err)
+	}
+	if !info.IsDir() {
+		return nil, fmt.Errorf("--sbom-per-image requires an existing --output directory: %q is not a directory", dir)
+	}
 	return formats, nil
 }
 

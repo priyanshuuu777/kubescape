@@ -550,6 +550,21 @@ and as the bare document when it covered one — the same shape `kubescape scan
 image` produces. The SBOM describes images only; posture results belong to the
 other formats, so pair them with `--format` when both are needed.
 
+For a tool that imports standalone SBOMs, add `--sbom-per-image` and set
+`--output` to an existing directory. Select one SBOM format per invocation.
+
+```bash
+mkdir -p sboms
+kubescape scan image nginx:1.28 redis:8 --format cyclonedx-json --sbom-per-image --output sboms
+```
+
+The flag writes one file per available image SBOM, even for a single image.
+Names start with `sbom-` and include a sanitized image reference and a hash of
+the full reference and platform. CycloneDX uses `.cdx.json` and SPDX uses
+`.spdx.json`. If a destination file already exists, the export reports an error.
+Without the flag, stdout and file output keep the same single-object or array
+shape described above.
+
 Without `--scan-images` there is nothing to describe and the scan stops before it
 starts, rather than writing an empty file. To scan an image directly, without a
 posture scan around it, use [`kubescape scan image`](#kubescape-scan-image).

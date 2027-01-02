@@ -149,6 +149,7 @@ type ScanInfo struct {
 	EncryptionEnabled         bool
 	View                      string                       //
 	Format                    string                       // Format results (table, json, junit ...)
+	SBOMPerImage              bool                         // Write one SBOM file per image to Output
 	Output                    string                       // Store results in an output file, Output file name
 	NotifyURLs                []string                     // Webhook destinations that receive a formatted posture summary
 	FormatVersion             string                       // Output object can be different between versions, this is for testing and backward compatibility

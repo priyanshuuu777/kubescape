@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"os"
+	"strings"
 
 	"github.com/anchore/syft/syft/format"
 	"github.com/anchore/syft/syft/format/cyclonedxjson"
@@ -21,7 +22,9 @@ const (
 var _ printer.IPrinter = &CycloneDXPrinter{}
 
 type CycloneDXPrinter struct {
-	writer *os.File
+	PerImage  bool
+	directory *os.Root
+	writer    *os.File
 }
 
 func NewCycloneDXPrinter() *CycloneDXPrinter {
@@ -31,6 +34,11 @@ func NewCycloneDXPrinter() *CycloneDXPrinter {
 func (cp *CycloneDXPrinter) SetWriter(ctx context.Context, outputFile string) error {
 	if cp == nil {
 		return fmt.Errorf("failed to set writer: printer is nil")
+	}
+	if cp.PerImage {
+		var err error
+		cp.directory, err = os.OpenRoot(strings.TrimSpace(outputFile))
+		return err
 	}
 	outputFile, explicitOutput := printer.ResolveOutputFile(printer.CycloneDXFormat, outputFile, cyclonedxOutputFile)
 	if explicitOutput {
@@ -52,7 +60,7 @@ func (cp *CycloneDXPrinter) ActionPrint(ctx context.Context, opaSessionObj *caut
 		logger.L().Ctx(ctx).Error("cyclonedx-json output requires scanned images")
 		return fmt.Errorf("cyclonedx-json output requires scanned images")
 	}
-	if cp.writer == nil {
+	if cp.writer == nil && cp.directory == nil {
 		return fmt.Errorf("failed to write cyclonedx-json output: output writer is nil")
 	}
 
@@ -63,6 +71,7 @@ func (cp *CycloneDXPrinter) ActionPrint(ctx context.Context, opaSessionObj *caut
 	}
 
 	var encodedDocs []json.RawMessage
+	var names []string
 	for _, scan := range imageScanData {
 		if scan.SBOM == nil {
 			logger.L().Ctx(ctx).Warning("skipping image with no SBOM data available for cyclonedx-json output")
@@ -76,11 +85,18 @@ func (cp *CycloneDXPrinter) ActionPrint(ctx context.Context, opaSessionObj *caut
 		}
 
 		encodedDocs = append(encodedDocs, json.RawMessage(data))
+		if cp.directory != nil {
+			names = append(names, sbomFileName(scan, printer.CycloneDXOutputExt))
+		}
 	}
 
 	if len(encodedDocs) == 0 {
 		logger.L().Ctx(ctx).Error("no SBOM data available for cyclonedx-json output")
 		return fmt.Errorf("no SBOM data available for cyclonedx-json output")
+	}
+
+	if cp.directory != nil {
+		return writeImageSBOMs(cp.directory, names, encodedDocs)
 	}
 
 	var outputBytes []byte
@@ -110,6 +126,9 @@ func (cp *CycloneDXPrinter) PrintNextSteps() {}
 
 // CloseWriter closes the CycloneDX output writer, returning any error from flushing or closing.
 func (cp *CycloneDXPrinter) CloseWriter() error {
+	if cp != nil && cp.directory != nil {
+		return cp.directory.Close()
+	}
 	if cp != nil && cp.writer != nil && cp.writer != os.Stdout {
 		return printer.CloseOutput(cp.writer)
 	}

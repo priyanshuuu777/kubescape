@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"os"
+	"strings"
 
 	"github.com/anchore/syft/syft/format"
 	"github.com/anchore/syft/syft/format/spdxjson"
@@ -21,7 +22,9 @@ const (
 var _ printer.IPrinter = &SPDXPrinter{}
 
 type SPDXPrinter struct {
-	writer *os.File
+	PerImage  bool
+	directory *os.Root
+	writer    *os.File
 }
 
 func NewSPDXPrinter() *SPDXPrinter {
@@ -31,6 +34,11 @@ func NewSPDXPrinter() *SPDXPrinter {
 func (sp *SPDXPrinter) SetWriter(ctx context.Context, outputFile string) error {
 	if sp == nil {
 		return fmt.Errorf("failed to set writer: printer is nil")
+	}
+	if sp.PerImage {
+		var err error
+		sp.directory, err = os.OpenRoot(strings.TrimSpace(outputFile))
+		return err
 	}
 	outputFile, explicitOutput := printer.ResolveOutputFile(printer.SPDXFormat, outputFile, spdxOutputFile)
 	if explicitOutput {
@@ -52,7 +60,7 @@ func (sp *SPDXPrinter) ActionPrint(ctx context.Context, opaSessionObj *cautils.O
 		logger.L().Ctx(ctx).Error("spdx-json output requires scanned images")
 		return fmt.Errorf("spdx-json output requires scanned images")
 	}
-	if sp.writer == nil {
+	if sp.writer == nil && sp.directory == nil {
 		return fmt.Errorf("failed to write spdx-json output: output writer is nil")
 	}
 
@@ -63,6 +71,7 @@ func (sp *SPDXPrinter) ActionPrint(ctx context.Context, opaSessionObj *cautils.O
 	}
 
 	var encodedDocs []json.RawMessage
+	var names []string
 	for _, scan := range imageScanData {
 		if scan.SBOM == nil {
 			logger.L().Ctx(ctx).Warning("skipping image with no SBOM data available for spdx-json output")
@@ -76,11 +85,18 @@ func (sp *SPDXPrinter) ActionPrint(ctx context.Context, opaSessionObj *cautils.O
 		}
 
 		encodedDocs = append(encodedDocs, json.RawMessage(data))
+		if sp.directory != nil {
+			names = append(names, sbomFileName(scan, printer.SPDXOutputExt))
+		}
 	}
 
 	if len(encodedDocs) == 0 {
 		logger.L().Ctx(ctx).Error("no SBOM data available for spdx-json output")
 		return fmt.Errorf("no SBOM data available for spdx-json output")
+	}
+
+	if sp.directory != nil {
+		return writeImageSBOMs(sp.directory, names, encodedDocs)
 	}
 
 	var outputBytes []byte
@@ -110,6 +126,9 @@ func (sp *SPDXPrinter) PrintNextSteps() {}
 
 // CloseWriter closes the SPDX output writer, returning any error from flushing or closing.
 func (sp *SPDXPrinter) CloseWriter() error {
+	if sp != nil && sp.directory != nil {
+		return sp.directory.Close()
+	}
 	if sp != nil && sp.writer != nil && sp.writer != os.Stdout {
 		return printer.CloseOutput(sp.writer)
 	}

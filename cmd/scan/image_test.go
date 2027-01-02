@@ -1067,3 +1067,17 @@ func TestGetImageCmd_NilKubescape(t *testing.T) {
 	err := cmd.RunE(cmd, []string{"nginx:1.27"})
 	require.EqualError(t, err, "uninitialized kubescape interface")
 }
+
+func TestGetScanCommand_ImageSBOMPerImage(t *testing.T) {
+	mockKubescape := &imageScanCaptureKubescape{}
+	cmd := GetScanCommand(mockKubescape)
+	dir := t.TempDir()
+	cmd.SetArgs([]string{
+		"image", "registry.example/app:a", "registry.example/app:b",
+		"--format", "cyclonedx-json", "--sbom-per-image", "--output", dir,
+	})
+
+	require.NoError(t, cmd.Execute())
+	assert.True(t, mockKubescape.scanInfo.SBOMPerImage)
+	assert.Equal(t, dir, mockKubescape.scanInfo.Output)
+}
