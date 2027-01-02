@@ -96,6 +96,10 @@ func collectSkippedControls(opaSessionObj *cautils.OPASessionObj) []skippedContr
 		if len(skippedMap) == 0 && len(opaSessionObj.Report.SummaryDetails.Frameworks) > 0 {
 			for _, fw := range opaSessionObj.Report.SummaryDetails.Frameworks {
 				for _, ctl := range fw.Controls {
+					// The top-level status is authoritative for scan-wide skip reporting.
+					if _, exists := opaSessionObj.Report.SummaryDetails.Controls[ctl.GetID()]; exists {
+						continue
+					}
 					if ctl.GetStatus() != nil && ctl.GetStatus().IsSkipped() {
 						if _, exists := skippedMap[ctl.GetID()]; !exists {
 							reason := extractReason(ctl.GetStatus())
